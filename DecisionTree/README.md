@@ -1,11 +1,9 @@
-KNN Classifier
+Decision Tree
 
-Machine Learning classification using K-Nearest Neighbors.
+Bank Marketing classification using the Decision Tree algorithm.
 
-Dataset: Glass Dataset
+Dataset: Bank Marketing
 
-Best K Value: 3
+Algorithm: Decision Tree Classifier
 
-Accuracy: 67.44%
-
-Libraries: Pandas, Matplotlib, Scikit-learn
+Library: Scikit-learn
