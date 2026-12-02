@@ -29,7 +29,3 @@ Technologies Used
 Purpose
 
 Created for learning, practicing, and understanding Machine Learning algorithms and neural network concepts through practical implementation.
-
-Author
-
-Abdul Waheed
